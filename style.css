@@ -1,0 +1,286 @@
+.container{
+    max-width: 1300px;
+}
+.article{
+    width: 80%;
+    display: flex;
+    margin-top: 15px;
+}
+.left{
+    width: 40%;
+    margin-top: 70px;
+}
+.right{
+    width: 40%;
+}
+.right>img{
+    height: 900px;
+    position:absolute;
+    right: 5px;
+    top: 10px;
+}
+.cards {
+  background-color: #c5c0c0;
+  cursor: pointer;
+  padding-left: 77px;
+  padding-right: 40px;
+  
+}
+ .cards:active{
+  background-color: rgb(12, 12, 12);
+  color: white;
+  transition:10sec;
+}
+.row2{
+    position: relative;
+    left: 65px;
+}
+.col>img{
+    height: 600px;
+    width: 120%;
+}
+.texts{
+    margin-left: 30px;
+    padding-left: 50px;
+}
+.img{
+    position: relative;
+    left: 750px;
+    bottom: 80px;
+}
+.web{
+    position: relative;
+    left: 90px;
+}
+.web>img{
+    width: 40%;
+}
+.to{
+    position: relative;
+    left: 650px;
+    bottom: 300px;
+}
+.to>img{
+    width: 40%;
+}
+#to{
+    position: relative;
+    left: 930px;
+    bottom: 320px;
+}
+.ui{
+    position: relative;
+    left: 50px;
+    bottom: 350px;
+}
+.ui>img{
+    width: 42%;
+}
+.ui2{
+    position: relative;
+    left: 660px;
+    bottom: 600px;
+}
+.ui2>img{
+    width: 40%;
+}
+.hi{
+    height: 1300px;
+}
+.ellipse{
+    display: flex;
+    justify-content: center;
+}
+.carousel-control-prev,.carousel-control-next{
+     background-color: rgb(91, 89, 109);
+     width: 3%;
+     height: 7%;
+     border-radius: 50%;
+     top: 400px;
+
+}
+.carousel-control-prev:active,.carousel-control-next:active{
+   background-color: black;
+}
+.carousel-control-prev{
+ left: 570px;
+}
+.carousel-control-next{
+  right: 570px;
+}
+.carousel-control-prev-icon, .carousel-control-next-icon{
+     width: 1rem;
+}
+ #logo{
+  height: 50px;
+  width: 70%;
+ }
+ .subs>input{
+    border-radius: 35%;
+    width: 80%;
+    height: 60px;
+    padding-left: 20px;
+    position: sticky;
+ }
+ .subs>button{
+    position: relative;
+    right: 110px;
+    height: 30px;
+    width: 20%;
+    top: 15px;
+    border-radius: 45%;
+    background-color: black;
+    color: white;
+ }
+@media(max-width:1075px){
+
+    .article{
+        flex-direction: column;
+    }
+
+    .left{
+        margin-right: 100px;
+    }
+    .right>img{
+        margin-top: 100px;
+        height: 150%;
+        width: 70%;
+        margin-left: 100px;
+    }
+
+}
+@media(max-width:985px){
+    .article{
+        flex-direction: column;
+    }
+
+    .left{
+        margin-right: 100px;
+        font-size: small;
+        font-weight: 100;
+        position: relative;
+        left: 170px;
+    }
+    #icon{
+        width: 70%;
+    }
+    .left>img ,.span{
+        width: 100%;
+    }
+    .right>img{
+        position: relative;
+        top: 0px;
+        height: 350px;
+        width: 150%;
+        margin-left: 100px;
+        margin-top: 0px;
+    }
+   .row1{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   }
+   .cards{
+     width: 50%;
+     margin-top: 20px;
+   }
+   .row2{
+    flex-direction: column;
+    left: 220px;
+    position: relative;
+    bottom: 50px;
+   }
+   .row2>.cards{
+    width: 45%;
+   }
+   .row{
+    display: flex;
+    flex-direction: column;
+}
+  .human{
+    width: 50%;
+  margin-left: 150px;
+  }
+
+  .about{
+    position: relative;
+    bottom: 90px;
+    left: 100px;
+    font-size: small;
+   font-weight: 100;
+  }
+.img{
+    position: relative;
+    left: 270px;
+    bottom: 160px;
+    
+}
+.img>img{
+   width: 20%;
+   height: 30px;
+}
+.image{
+    flex-direction: column;
+    height: 50px;
+    width: 30%;
+    position: relative;
+    left: 290px;
+    margin-bottom: 10px;
+}
+.hi{
+    position: relative;
+    top: 600px;
+}
+.web{
+    position: relative;
+    left: 220px;
+    top: 5px;
+    width: 55%;
+}
+.to{
+     position: relative;
+    left: 370px;
+    bottom: 245px;
+    width: 55%;
+}
+.ui{
+      position: relative;
+    left: 170px;
+    bottom: 235px;
+    width: 53%;
+}
+.ui2{
+    position: relative;
+    left: 370px;
+    bottom: 395px;
+    width: 55%;
+}
+.carousel{
+    position: relative;
+    bottom: 300px;
+    left: 20px;
+    width: 80%;
+    font-size: small;
+}
+.roww{
+    position: relative;
+    bottom: 330px;
+    font-size: x-small;
+    left: 20px;
+    width: 80%;
+}
+.team{
+    align-items: center;
+    display: flex;
+}
+.subs{
+  width: 100%;
+  height: 40px;
+}
+.subs>button{
+    display: none;
+}
+.foot{
+    margin-right: 50px;
+}
+}
